@@ -1,3 +1,5 @@
+> Žákovský projekt třídy 2.EP, školní rok 2022/23, SPŠ Trutnov. Projekt se už neudržuje.
+
 # Panzerschlachtfeld im Labyrinth
 
 ## Hlavní menu
